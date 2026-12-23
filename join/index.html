@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Join my league on Slate</title>
+  <meta name="description" content="Pick NBA, NFL and NHL winners with friends. Free to play. No real money.">
+  <meta property="og:title" content="Join my league on Slate">
+  <meta property="og:description" content="Pick NBA, NFL and NHL winners with friends. Free to play. No real money.">
+  <meta property="og:image" content="https://slate-picks.github.io/icon.png">
+  <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<main>
+  <header>
+    <a class="brand" href="../">Slate</a>
+    <nav><a href="../">Support</a><a href="../privacy.html">Privacy Policy</a><a href="../terms.html">Terms of Use</a></nav>
+  </header>
+
+  <h1>You're invited to a Slate league</h1>
+  <p class="muted">Pick NBA, NFL and NHL winners with friends. Free to play. No real money. No prizes.</p>
+
+  <div class="card" id="code-card" hidden>
+    <p class="muted">Invite code</p>
+    <p class="invite-code" id="code"></p>
+    <p><a class="button" id="open" href="slate://join">Open in Slate</a></p>
+  </div>
+
+  <h2>How to join</h2>
+  <ol>
+    <li>Get Slate from the <a href="https://apps.apple.com/app/id6839409076">App Store</a> (free).</li>
+    <li>Sign in and choose a username.</li>
+    <li>Tap this invite link again, or open the <strong>Leagues</strong> tab, tap <strong>Join with code</strong> and enter the code above.</li>
+  </ol>
+  <p class="muted">Your league points count from games that start after you join.</p>
+</main>
+<script>
+  // Show the code from the link (?c=K7QM4X). Only letters and numbers are kept.
+  var code = (new URLSearchParams(location.search).get('c') || '').toUpperCase().replace(/[^A-Z0-9]/g, '').slice(0, 6);
+  if (code.length === 6) {
+    document.getElementById('code').textContent = code;
+    document.getElementById('open').href = 'slate://join?c=' + code;
+    document.getElementById('code-card').hidden = false;
+  }
+</script>
+</body>
+</html>

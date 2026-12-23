@@ -1,0 +1,13 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": ["G68UTHU364.com.snapcallisa.slate"],
+        "components": [
+          { "/": "/join", "comment": "League invite links" },
+          { "/": "/join/*", "comment": "League invite links" }
+        ]
+      }
+    ]
+  }
+}
