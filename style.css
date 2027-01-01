@@ -89,3 +89,6 @@ ol { padding-left: 22px; }
 .price-row { display: flex; justify-content: space-between; gap: 12px; padding: 10px 0; border-top: 1px solid var(--border); }
 .price-row:first-of-type { border-top: 0; }
 .price-row strong { white-space: nowrap; }
+.shots.four { flex-wrap: wrap; }
+.shots.four img { width: calc((100% - 36px) / 4); }
+@media (max-width: 560px) { .shots.four img { width: calc((100% - 12px) / 2); } }
